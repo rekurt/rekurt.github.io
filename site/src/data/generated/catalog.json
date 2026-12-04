@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "owner": "rekurt",
-  "syncedAt": "2026-12-04T01:10:45Z",
+  "syncedAt": "2026-12-04T10:21:40Z",
   "products": [
     {
       "slug": "matching-engine",
@@ -2520,10 +2520,10 @@
       "defaultBranch": "master",
       "headSha": "d1e8862e280c0b14060d78d11be190c71897ea7f",
       "license": "MIT",
-      "updatedAt": "2026-10-10T11:51:03Z",
+      "updatedAt": "2026-12-04T09:48:36Z",
       "pushedAt": "2026-10-14T22:02:46Z",
       "archived": false,
-      "stars": 2,
+      "stars": 3,
       "role": "primary",
       "version": {
         "value": "v0.1.0",
@@ -3500,9 +3500,9 @@
       "language": "Go",
       "hasPages": true,
       "defaultBranch": "main",
-      "headSha": "f84f3afdc88d5233da48d453e8070040f98ffc8b",
+      "headSha": "52911546c2c2a825e158ff1fe04bfabdd3c21a88",
       "updatedAt": "2026-11-12T02:21:20Z",
-      "pushedAt": "2026-11-30T16:24:27Z",
+      "pushedAt": "2026-12-04T01:11:09Z",
       "archived": false,
       "stars": 0,
       "role": "portfolio-hub",
