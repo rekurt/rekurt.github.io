@@ -1,6 +1,6 @@
 # Public repository audit
 
-Snapshot: 2026-12-11T16:27:01Z
+Snapshot: 2026-12-14T09:31:04Z
 103 public repositories · 22 original · 81 fork
 
 | Repository | Role | Origin | Language | Version | Website | Documentation | Last push |
@@ -73,7 +73,7 @@ Snapshot: 2026-12-11T16:27:01Z
 | [rekurt/command-line-tools](https://github.com/rekurt/command-line-tools) | fork | fork of `gendotnew/command-line-tools` | — | — | — | — | 2026-10-09 |
 | [rekurt/cortex-forge](https://github.com/rekurt/cortex-forge) | primary | original | Python | v2.0.0 | [open](https://rekurt.github.io/cortex-forge/) | — | 2026-11-16 |
 | [rekurt/dadata](https://github.com/rekurt/dadata) | fork | fork of `ekomobile/dadata` | — | — | — | — | 2025-07-23 |
-| [rekurt/dbdiff](https://github.com/rekurt/dbdiff) | primary | original | Rust | v0.2.3 | [open](https://rekurt.github.io/dbdiff/) | — | 2026-12-11 |
+| [rekurt/dbdiff](https://github.com/rekurt/dbdiff) | primary | original | Rust | v0.2.3 | [open](https://rekurt.github.io/dbdiff/) | — | 2026-12-14 |
 | [rekurt/depth](https://github.com/rekurt/depth) | primary | original | TypeScript | v0.1.0 | [open](https://rekurt.github.io/depth/) | — | 2026-10-14 |
 | [rekurt/dev-resources](https://github.com/rekurt/dev-resources) | fork | fork of `marcelscruz/dev-resources` | — | 1.0.0 | — | — | 2026-10-12 |
 | [rekurt/ethereum-etl-postgres](https://github.com/rekurt/ethereum-etl-postgres) | fork | fork of `blockchain-etl/ethereum-etl-postgres` | Shell | — | — | — | 2023-08-25 |
